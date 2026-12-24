@@ -78,7 +78,7 @@ export interface PricingTier {
 }
 
 /** Lien de prise de RDV — même compte Calendly que le reste d'AgentImpact. */
-export const CALENDLY_URL = "https://calendly.com/nadir-lahyani-agentimpact/30min";
+export const CALENDLY_URL = "https://calendly.com/nadir-lahyani-agentimpact/diagnostic-agentimpact-30-min";
 
 export const PRICING_TIERS: readonly PricingTier[] = [
   {
