@@ -34,7 +34,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "HostIA — Agent vocal IA pour restaurants | Réservations 24/7",
   description:
-    "HostIA est un agent vocal IA pour restaurants : il répond au téléphone 24/7, prend les réservations, envoie le lien d'acompte et notifie l'équipe. Dès 150€/mois.",
+    "HostIA, agent vocal IA pour restaurants : répond au téléphone 24/7, prend les réservations, envoie le lien d'acompte, notifie l'équipe. Dès 150€/mois.",
   metadataBase: new URL("https://hostia.agentimpact.fr"),
   alternates: { canonical: "https://hostia.agentimpact.fr" },
   robots: { index: true, follow: true },
