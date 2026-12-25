@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/seo/json-ld";
-import { APP_URL, CALENDLY_URL, PRICING_TIERS, breadcrumbSchema } from "@/lib/seo/schemas";
+import { APP_URL, BOOKING_URL, PRICING_TIERS, breadcrumbSchema } from "@/lib/seo/schemas";
 import { socialMetadata } from "@/lib/seo/social";
 
 export const metadata: Metadata = {
@@ -89,7 +89,7 @@ export default function PricingDetailsPage() {
         <section className="details-help">
           <h2 className="font-serif">Trouvons la formule qui vous convient.</h2>
           <p>Parlez-nous de votre service, de vos appels et de votre équipe. Nous vous aiderons à choisir votre formule et à clarifier la facturation et les taxes avant votre abonnement.</p>
-          <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn-primary">Réserver un appel de 30 minutes</a>
+          <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-primary">Réserver un appel de 30 minutes</a>
           <p className="details-language-note">HostIA répond aux appels de votre restaurant en français.</p>
         </section>
       </main>
