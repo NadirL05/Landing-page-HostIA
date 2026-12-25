@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { PRICING_TIERS, CALENDLY_URL, APP_URL } from "@/lib/seo/schemas";
+import { PRICING_TIERS, BOOKING_URL, APP_URL } from "@/lib/seo/schemas";
 
 function CheckIcon({ ink }: { ink?: boolean }) {
   return (
@@ -102,7 +102,7 @@ export function PricingCards() {
       })}
       <p style={{ gridColumn: "1 / -1", textAlign: "center", fontSize: 13, color: "var(--text-tertiary)", marginTop: 8 }}>
         Pas sûr du plan qui convient à votre restaurant ?{" "}
-        <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "underline" }}>
+        <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "underline" }}>
           Réservez un appel de 30 min
         </a>
         .

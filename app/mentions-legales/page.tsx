@@ -102,7 +102,7 @@ export default function MentionsLegalesPage() {
             Mentions légales
           </h1>
           <p style={{ fontSize: 14, color: "var(--text-tertiary)" }}>
-            Dernière mise à jour : 21 octobre 2026
+            Dernière mise à jour : 25 décembre 2026
           </p>
 
           <Section title="1. Éditeur du site">
@@ -163,7 +163,7 @@ export default function MentionsLegalesPage() {
               Les informations publiées sur ce site sont fournies à titre indicatif et peuvent être
               modifiées à tout moment. L&rsquo;éditeur met tout en œuvre pour en assurer l&rsquo;exactitude,
               sans pouvoir en garantir l&rsquo;exhaustivité. Les liens vers des sites tiers (Stripe,
-              Calendly) sont proposés à titre de commodité : leur contenu n&rsquo;engage pas la
+              Cal.com) sont proposés à titre de commodité : leur contenu n&rsquo;engage pas la
               responsabilité de l&rsquo;éditeur.
             </p>
           </Section>

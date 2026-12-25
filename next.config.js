@@ -30,7 +30,7 @@ const LINK_HEADER = {
 //   /_vercel/speed-insights/...), donc 'self' suffit, pas besoin d'allowlister un
 //   domaine externe. Le JSON-LD (components/seo/json-ld.tsx) est un <script
 //   type="application/ld+json"> inline : ignoré par script-src (ce n'est pas un
-//   type MIME JS), pas d'impact CSP. Stripe/Calendly sont de simples liens <a
+//   type MIME JS), pas d'impact CSP. Stripe/Cal.com sont de simples liens <a
 //   href> (navigation, pas de requête interceptée par CSP) — vérifié dans
 //   components/marketing/pricing-cards.tsx, pas d'iframe ni de fetch/XHR ailleurs
 //   dans le repo.

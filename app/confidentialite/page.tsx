@@ -75,7 +75,7 @@ const PROCESSINGS: readonly ProcessingRow[] = [
   },
   {
     purpose: "Prise de rendez-vous pour une démonstration",
-    data: "Nom, adresse e-mail, créneau choisi, informations renseignées dans Calendly",
+    data: "Nom, adresse e-mail, créneau choisi, informations renseignées dans Cal.com",
     legalBasis: "Mesures précontractuelles à la demande de la personne",
     retention: "3 ans à compter du dernier contact",
   },
@@ -97,7 +97,7 @@ const PROCESSORS: readonly { name: string; role: string }[] = [
     role: "Traitement des paiements et acomptes de réservation",
   },
   {
-    name: "Calendly LLC",
+    name: "Cal.com, Inc.",
     role: "Prise de rendez-vous en ligne pour les démonstrations",
   },
 ];
@@ -136,7 +136,7 @@ export default function ConfidentialitePage() {
             Politique de confidentialité
           </h1>
           <p style={{ fontSize: 14, color: "var(--text-tertiary)" }}>
-            Dernière mise à jour : 21 octobre 2026
+            Dernière mise à jour : 25 décembre 2026
           </p>
 
           <Section title="1. Responsable du traitement">
@@ -233,7 +233,7 @@ export default function ConfidentialitePage() {
               cookies.
             </p>
             <p style={paragraphStyle}>
-              Le module de prise de rendez-vous est fourni par Calendly et n&rsquo;est chargé que
+              Le module de prise de rendez-vous est fourni par Cal.com et n&rsquo;est chargé que
               lorsque vous cliquez sur un lien de réservation de démonstration. Il dépose ses propres
               traceurs, soumis à la politique de confidentialité de son éditeur. Le paiement de
               l&rsquo;abonnement ou de l&rsquo;acompte de réservation est traité par Stripe, qui peut

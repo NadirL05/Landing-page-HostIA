@@ -27,7 +27,7 @@ sans réponse pendant le service.
 - Ne remplace pas le personnel : transfère à l'équipe tout ce qui sort de
   son périmètre.
 - Site : https://hostia.agentimpact.fr
-- Contact / démo : lien Calendly disponible sur le site.
+- Contact / démo : lien Cal.com disponible sur le site.
 
 Pour le détail complet (FAQ, schémas structurés), voir
 https://hostia.agentimpact.fr/llms.txt et le JSON-LD publié sur le site.
