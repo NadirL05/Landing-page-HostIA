@@ -11,7 +11,7 @@ import { USE_CASES } from "@/lib/seo/use-cases";
 export const metadata: Metadata = {
   title: "Ressources | HostIA",
   description:
-    "Articles pour restaurateurs sur la gestion des appels, la prise de réservation et l'organisation du service : coût d'un appel manqué, tactiques pendant le coup de feu, IA vocale vs standardiste humain.",
+    "Conseils pour restaurateurs : coût d'un appel manqué, gestion du téléphone pendant le coup de feu, IA vocale ou standardiste humain.",
   alternates: { canonical: "/ressources" },
   ...socialMetadata({
     title: "Ressources HostIA",

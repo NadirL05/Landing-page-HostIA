@@ -2,6 +2,22 @@
 
 Journal des changements SEO, du plus récent au plus ancien. Chaque entrée renvoie à l'audit qui la justifie et dit comment la vérifier.
 
+## 2026-12-25 — Méta descriptions raccourcies (AGE-197)
+
+Source : signalement Ahrefs du 19/12/2026 (5 descriptions trop longues), longueurs mesurées en ligne le 24/12/2026, accord de Nadir du 25/12/2026. Branche `seo/meta-descriptions-2026-12-25`.
+
+| Page | Fichier | Avant | Après |
+|---|---|---|---|
+| `/` | `app/layout.tsx` | 161 caractères | 150 |
+| `/ressources` | `app/ressources/page.tsx` | 201 | 132 |
+| `/ressources/combien-coute-un-appel-manque-restaurant` | `lib/seo/articles.ts` | 169 | 144 |
+| `/ressources/repondre-au-telephone-pendant-le-coup-de-feu` | `lib/seo/articles.ts` | 179 | 151 |
+| `/ressources/ia-vocale-vs-standardiste-humain-restaurant` | `lib/seo/articles.ts` | 164 | 145 |
+
+Les descriptions des articles alimentent aussi Open Graph et le JSON-LD Article. Aucun prix ni promesse ajouté. `dateModified` et lastmod inchangés : aucun contenu visible n'a été modifié.
+
+Vérification : longueur de `<meta name="description">` dans le HTML généré (155 caractères au plus) et `npm run seo:check`. Retour arrière : `git revert` du commit.
+
 ## 2026-10-26 — Corrections issues de l'audit SEO/GEO du 26/10/2026
 
 Source : audit RosoAI SEO/GEO V4 (`SEO_AUDIT_2026-10-26.md`, relais 03, 07 et 22), accord de Nadir du 26/10 (« go pour tout, relie les sites »). Branche `seo/fix-gsc-indexation`.

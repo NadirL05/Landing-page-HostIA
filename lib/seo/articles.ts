@@ -27,7 +27,7 @@ export const ARTICLES: readonly ArticleMeta[] = [
     title: "Combien coûte un appel manqué dans un restaurant",
     navTitle: "Combien coûte un appel manqué",
     description:
-      "Un appel non décroché pendant le service a un coût réel, pas seulement théorique. Méthode de calcul avec vos propres chiffres, sans statistique sectorielle invérifiable.",
+      "Un appel non décroché pendant le service a un coût réel. Méthode de calcul avec vos propres chiffres, sans statistique sectorielle invérifiable.",
     excerpt:
       "Un client qui n'a personne au bout du fil ne rappelle pas toujours plus tard — il appelle souvent le restaurant d'à côté. Voici comment chiffrer ce que ça vous coûte vraiment, avec vos chiffres à vous.",
     kicker: "Coût d'inaction",
@@ -40,7 +40,7 @@ export const ARTICLES: readonly ArticleMeta[] = [
     title: "Répondre au téléphone pendant le coup de feu : ce qui marche vraiment",
     navTitle: "Répondre pendant le coup de feu",
     description:
-      "Renvoi d'appel, répondeur avec rappel, standard externalisé, agent vocal IA : quatre options réalistes pour ne plus perdre d'appels pendant le service, avec leurs vrais compromis.",
+      "Renvoi d'appel, répondeur, standard externalisé, agent vocal IA : quatre options pour ne plus perdre d'appels pendant le service, avec leurs compromis.",
     excerpt:
       "Il n'y a pas une seule bonne réponse à « qui décroche pendant le coup de feu ? ». Il y a quatre options concrètes, chacune avec un vrai compromis à assumer.",
     kicker: "Organisation du service",
@@ -53,7 +53,7 @@ export const ARTICLES: readonly ArticleMeta[] = [
     title: "IA vocale vs standardiste humain pour un restaurant : comparatif honnête",
     navTitle: "IA vocale vs standardiste humain",
     description:
-      "Coût, disponibilité, ce qu'un humain fait mieux, ce qu'une IA vocale fait mieux : comparatif sans parti pris pour savoir quelle option correspond à quel restaurant.",
+      "Coût, disponibilité, points forts de l'humain et de l'IA vocale : un comparatif sans parti pris pour choisir l'option adaptée à votre restaurant.",
     excerpt:
       "Ni « l'IA remplace tout » ni « rien ne vaut un humain » : un comparatif qui assume les deux options ont leur restaurant cible, et que ce n'est pas le même.",
     kicker: "Comparatif",
